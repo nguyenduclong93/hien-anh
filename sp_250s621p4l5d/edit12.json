@@ -2,6 +2,12 @@
  "dong": "Bạn không thiếu thời gian, bạn đang cho thuật toán mượn nó.",
  "trich": "Những ngày đẹp nhất của đời lại là những ngày qua đi sớm nhất.",
  "sach": "Về sự ngắn ngủi của đời người · Seneca",
+ "nhac": {
+  "tac_gia": "Erik Satie, Gymnopédie số 1 (1888)",
+  "nguon": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
  "tranh": [
   {
    "id": 216794,
@@ -74,15 +80,7 @@
    "nam": "1877",
    "nguon": "https://www.artic.edu/artworks/39954",
    "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 72190,
-   "ten": "An Old Man in a Fur Cap",
-   "hoa_si": "Karel van der Pluym",
-   "nam": "c. 1655",
-   "nguon": "https://www.artic.edu/artworks/72190",
-   "giay_phep": "CC0, Art Institute of Chicago"
   }
  ],
- "dai": 13.4
+ "dai": 13.9
 }

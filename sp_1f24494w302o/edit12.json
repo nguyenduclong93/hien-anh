@@ -2,6 +2,12 @@
  "dong": "Hiểu một chuyện tới tận gốc hơn biết mười chuyện qua loa.",
  "trich": "Dập lửa nhỏ là nuôi lửa lớn.",
  "sach": "Antifragile · Nassim Nicholas Taleb",
+ "nhac": {
+  "tac_gia": "Claude Debussy, Clair de lune (1905)",
+  "nguon": "https://www.mutopiaproject.org/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
  "tranh": [
   {
    "id": 95998,
@@ -84,5 +90,5 @@
    "giay_phep": "CC0, Art Institute of Chicago"
   }
  ],
- "dai": 13.4
+ "dai": 12.72
 }
