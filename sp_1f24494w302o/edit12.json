@@ -1,0 +1,88 @@
+{
+ "dong": "Hiểu một chuyện tới tận gốc hơn biết mười chuyện qua loa.",
+ "trich": "Dập lửa nhỏ là nuôi lửa lớn.",
+ "sach": "Antifragile · Nassim Nicholas Taleb",
+ "tranh": [
+  {
+   "id": 95998,
+   "ten": "Old Man with a Gold Chain",
+   "hoa_si": "Rembrandt van Rijn",
+   "nam": "1631",
+   "nguon": "https://www.artic.edu/artworks/95998",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 62393,
+   "ten": "Snow Field, Morning, Roxbury",
+   "hoa_si": "John La Farge",
+   "nam": "1864",
+   "nguon": "https://www.artic.edu/artworks/62393",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 39496,
+   "ten": "At the Railway Station",
+   "hoa_si": "Alfred Stevens",
+   "nam": "c. 1874",
+   "nguon": "https://www.artic.edu/artworks/39496",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 20684,
+   "ten": "Paris Street; Rainy Day",
+   "hoa_si": "Gustave Caillebotte",
+   "nam": "1877",
+   "nguon": "https://www.artic.edu/artworks/20684",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 56905,
+   "ten": "Nocturne: Blue and Gold—Southampton Water",
+   "hoa_si": "James McNeill Whistler",
+   "nam": "1872",
+   "nguon": "https://www.artic.edu/artworks/56905",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 28868,
+   "ten": "Woman and Child (Silence)",
+   "hoa_si": "Auguste Boulard, the Elder",
+   "nam": "1855/60",
+   "nguon": "https://www.artic.edu/artworks/28868",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 152747,
+   "ten": "York Harbor, Coast of Maine",
+   "hoa_si": "Martin Johnson Heade",
+   "nam": "1877",
+   "nguon": "https://www.artic.edu/artworks/152747",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 146701,
+   "ten": "Mountain Brook",
+   "hoa_si": "Albert Bierstadt",
+   "nam": "1863",
+   "nguon": "https://www.artic.edu/artworks/146701",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 39011,
+   "ten": "Library of Winchester College",
+   "hoa_si": "Frederick MacKenzie",
+   "nam": "c. 1816",
+   "nguon": "https://www.artic.edu/artworks/39011",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 88632,
+   "ten": "Madame François Buron",
+   "hoa_si": "Jacques Louis David",
+   "nam": "1769",
+   "nguon": "https://www.artic.edu/artworks/88632",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  }
+ ],
+ "dai": 13.4
+}
