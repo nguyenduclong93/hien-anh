@@ -1,110 +1,63 @@
 {
- "dong": "Người hỏi \"vì sao\" thường đi xa hơn người chỉ biết \"cái gì\".",
+ "dong": "Báo cáo tháng nào cũng xanh, mà khách thì cứ bỏ đi.",
  "trich": "Con số được đem ra thưởng phạt thì đẹp dần, còn điều nó định đo thì cứ thế tối đi.",
  "sach": "Nhìn bằng mắt nhà nước · James C. Scott",
+ "cam": "canh",
  "nhac": {
-  "tac_gia": "Ludwig van Beethoven, Sonata Pathétique, chương 2 (1798)",
-  "nguon": "https://www.mutopiaproject.org/",
+  "tac_gia": "Ludwig van Beethoven, Sonata Ánh trăng, chương 1 (1801)",
+  "nguon": "https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/",
   "giay_phep": "Public Domain",
   "tieng_dan": "UprightPianoKW, FreePats, CC0"
  },
  "tranh": [
   {
-   "id": 95998,
-   "ten": "Old Man with a Gold Chain",
-   "hoa_si": "Rembrandt van Rijn",
-   "nam": "1631",
-   "nguon": "https://www.artic.edu/artworks/95998",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "met:437451",
+   "ten": "John Barker (1707–1787)",
+   "hoa_si": "Sir Joshua Reynolds",
+   "nam": "1786",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437451",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
   },
   {
-   "id": 28146,
-   "ten": "Alpine Scene",
-   "hoa_si": "Gustave Doré",
-   "nam": "1865",
-   "nguon": "https://www.artic.edu/artworks/28146",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "cma:141935",
+   "ten": "Samuel Williams",
+   "hoa_si": "Washington Allston",
+   "nam": "c. 1817",
+   "nguon": "https://clevelandart.org/art/1965.474",
+   "giay_phep": "CC0, Cleveland Museum of Art"
   },
   {
-   "id": 216794,
-   "ten": "Young Clergyman Reading",
-   "hoa_si": "Martinus Rørbye",
-   "nam": "1836",
-   "nguon": "https://www.artic.edu/artworks/216794",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "met:437171",
+   "ten": "The Old Castle",
+   "hoa_si": "Emanuel Murant",
+   "nam": "",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437171",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
   },
   {
-   "id": 60294,
-   "ten": "New York Street",
-   "hoa_si": "Childe Hassam",
-   "nam": "1902",
-   "nguon": "https://www.artic.edu/artworks/60294",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "met:437472",
+   "ten": "Arches in Ruins",
+   "hoa_si": "Hubert Robert",
+   "nam": "",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437472",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
   },
   {
-   "id": 16370,
-   "ten": "Fishing Boats off an Estuary",
-   "hoa_si": "Jan van Goyen",
-   "nam": "1633",
-   "nguon": "https://www.artic.edu/artworks/16370",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "met:437475",
+   "ten": "A Colonnade in Ruins",
+   "hoa_si": "Hubert Robert",
+   "nam": "",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437475",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
   },
   {
-   "id": 88632,
-   "ten": "Madame François Buron",
-   "hoa_si": "Jacques Louis David",
-   "nam": "1769",
-   "nguon": "https://www.artic.edu/artworks/88632",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 152747,
-   "ten": "York Harbor, Coast of Maine",
-   "hoa_si": "Martin Johnson Heade",
-   "nam": "1877",
-   "nguon": "https://www.artic.edu/artworks/152747",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 57996,
-   "ten": "The Eruption of Vesuvius",
-   "hoa_si": "Pierre-Jacques Volaire",
-   "nam": "1771",
-   "nguon": "https://www.artic.edu/artworks/57996",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 144969,
-   "ten": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
-   "hoa_si": "Carl Blechen",
-   "nam": "1834",
-   "nguon": "https://www.artic.edu/artworks/144969",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 28868,
-   "ten": "Woman and Child (Silence)",
-   "hoa_si": "Auguste Boulard, the Elder",
-   "nam": "1855/60",
-   "nguon": "https://www.artic.edu/artworks/28868",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 57163,
-   "ten": "New England Scenery",
-   "hoa_si": "Thomas Cole",
-   "nam": "1839",
-   "nguon": "https://www.artic.edu/artworks/57163",
-   "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 81512,
-   "ten": "Interrupted Reading",
-   "hoa_si": "Jean Baptiste Camille Corot",
-   "nam": "c. 1870",
-   "nguon": "https://www.artic.edu/artworks/81512",
-   "giay_phep": "CC0, Art Institute of Chicago"
+   "id": "met:437471",
+   "ten": "Aqueduct in Ruins",
+   "hoa_si": "Hubert Robert",
+   "nam": "",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437471",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
   }
  ],
- "dai": 14.93
+ "dai": 14.63
 }
