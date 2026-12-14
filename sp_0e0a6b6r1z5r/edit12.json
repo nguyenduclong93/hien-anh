@@ -1,0 +1,94 @@
+{
+ "dong": "Người nghĩ kỹ ngày càng hiếm, và ngày càng có giá.",
+ "trich": "Số liệu chỉ ghi lại những gì đã xảy ra, còn cú ngã lớn nhất thường đến từ chuyện chưa từng xảy ra.",
+ "sach": "23 điều họ không nói với bạn về chủ nghĩa tư bản · Ha-Joon Chang",
+ "nhac": {
+  "tac_gia": "Erik Satie, Gymnopédie số 1 (1888)",
+  "nguon": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
+ "tranh": [
+  {
+   "id": 72190,
+   "ten": "An Old Man in a Fur Cap",
+   "hoa_si": "Karel van der Pluym",
+   "nam": "c. 1655",
+   "nguon": "https://www.artic.edu/artworks/72190",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 62393,
+   "ten": "Snow Field, Morning, Roxbury",
+   "hoa_si": "John La Farge",
+   "nam": "1864",
+   "nguon": "https://www.artic.edu/artworks/62393",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 88632,
+   "ten": "Madame François Buron",
+   "hoa_si": "Jacques Louis David",
+   "nam": "1769",
+   "nguon": "https://www.artic.edu/artworks/88632",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 60294,
+   "ten": "New York Street",
+   "hoa_si": "Childe Hassam",
+   "nam": "1902",
+   "nguon": "https://www.artic.edu/artworks/60294",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 68792,
+   "ten": "A Marine",
+   "hoa_si": "George Inness",
+   "nam": "c. 1874–75",
+   "nguon": "https://www.artic.edu/artworks/68792",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 28868,
+   "ten": "Woman and Child (Silence)",
+   "hoa_si": "Auguste Boulard, the Elder",
+   "nam": "1855/60",
+   "nguon": "https://www.artic.edu/artworks/28868",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 28146,
+   "ten": "Alpine Scene",
+   "hoa_si": "Gustave Doré",
+   "nam": "1865",
+   "nguon": "https://www.artic.edu/artworks/28146",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 102619,
+   "ten": "Fujiwara no Yasumasa Playing His Flute in the Moonlight",
+   "hoa_si": "Tsukioka Yoshitoshi",
+   "nam": "About 1883",
+   "nguon": "https://www.artic.edu/artworks/102619",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 39011,
+   "ten": "Library of Winchester College",
+   "hoa_si": "Frederick MacKenzie",
+   "nam": "c. 1816",
+   "nguon": "https://www.artic.edu/artworks/39011",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 81065,
+   "ten": "Woman reading poems in a study room",
+   "hoa_si": "Katsushika Hokuga",
+   "nam": "c. 1833",
+   "nguon": "https://www.artic.edu/artworks/81065",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  }
+ ],
+ "dai": 14.72
+}
