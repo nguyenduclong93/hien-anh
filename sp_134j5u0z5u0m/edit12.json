@@ -2,6 +2,12 @@
  "dong": "Ai cũng đọc tin. Ít người đọc ra chuyện đằng sau.",
  "trich": "Một người mất gia đình và làng xóm vào khoảng năm 1750 thì coi như đã chết.",
  "sach": "Sapiens: Lược sử loài người · Yuval Noah Harari",
+ "nhac": {
+  "tac_gia": "Ludwig van Beethoven, Sonata Pathétique, chương 2 (1798)",
+  "nguon": "https://www.mutopiaproject.org/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
  "tranh": [
   {
    "id": 81512,
@@ -74,7 +80,31 @@
    "nam": "c. 1610",
    "nguon": "https://www.artic.edu/artworks/88619",
    "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 81512,
+   "ten": "Interrupted Reading",
+   "hoa_si": "Jean Baptiste Camille Corot",
+   "nam": "c. 1870",
+   "nguon": "https://www.artic.edu/artworks/81512",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 57163,
+   "ten": "New England Scenery",
+   "hoa_si": "Thomas Cole",
+   "nam": "1839",
+   "nguon": "https://www.artic.edu/artworks/57163",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 81065,
+   "ten": "Woman reading poems in a study room",
+   "hoa_si": "Katsushika Hokuga",
+   "nam": "c. 1833",
+   "nguon": "https://www.artic.edu/artworks/81065",
+   "giay_phep": "CC0, Art Institute of Chicago"
   }
  ],
- "dai": 13.4
+ "dai": 14.52
 }

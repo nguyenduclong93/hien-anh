@@ -2,6 +2,12 @@
  "dong": "Giữ được sự chú ý là giữ được đời mình.",
  "trich": "Điều ta đang nghĩ tới bao giờ cũng trông quan trọng hơn thật, chỉ vì lúc ấy nó chiếm hết chỗ trong đầu.",
  "sach": "Tư duy nhanh và chậm · Daniel Kahneman",
+ "nhac": {
+  "tac_gia": "Ludwig van Beethoven, Sonata Pathétique, chương 2 (1798)",
+  "nguon": "https://www.mutopiaproject.org/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
  "tranh": [
   {
    "id": 84707,
@@ -74,7 +80,31 @@
    "nam": "1889",
    "nguon": "https://www.artic.edu/artworks/28560",
    "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 84707,
+   "ten": "Sir Thomas Rumbold, Bt.",
+   "hoa_si": "Sir Joshua Reynolds",
+   "nam": "1788",
+   "nguon": "https://www.artic.edu/artworks/84707",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 183293,
+   "ten": "Solitude",
+   "hoa_si": "Joshua Shaw",
+   "nam": "1818",
+   "nguon": "https://www.artic.edu/artworks/183293",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 59779,
+   "ten": "Portrait of a Lady",
+   "hoa_si": "Adolphe Joseph Thomas Monticelli",
+   "nam": "1870–79",
+   "nguon": "https://www.artic.edu/artworks/59779",
+   "giay_phep": "CC0, Art Institute of Chicago"
   }
  ],
- "dai": 13.4
+ "dai": 14.1
 }

@@ -2,6 +2,12 @@
  "dong": "Kiểu người đọc trước khi tin.",
  "trich": "Vợ khen vì thương mình, thiếp khen vì sợ mình, khách khen vì có việc muốn nhờ mình.",
  "sach": "Những đòn tâm lý trong thuyết phục · Robert B. Cialdini",
+ "nhac": {
+  "tac_gia": "Erik Satie, Gymnopédie số 1 (1888)",
+  "nguon": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
  "tranh": [
   {
    "id": 14574,
@@ -66,15 +72,7 @@
    "nam": "c. 1861",
    "nguon": "https://www.artic.edu/artworks/71971",
    "giay_phep": "CC0, Art Institute of Chicago"
-  },
-  {
-   "id": 144969,
-   "ten": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
-   "hoa_si": "Carl Blechen",
-   "nam": "1834",
-   "nguon": "https://www.artic.edu/artworks/144969",
-   "giay_phep": "CC0, Art Institute of Chicago"
   }
  ],
- "dai": 13.4
+ "dai": 13.08
 }
