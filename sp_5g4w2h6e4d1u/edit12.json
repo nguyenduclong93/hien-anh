@@ -1,0 +1,55 @@
+{
+ "dong": "Chưa dám quyết vì sợ mình đoán sai?",
+ "trich": "Nếu ta lo mình phải đoán, thì thật ra ta đã đang đoán rồi.",
+ "sach": "Tư duy đặt cược · Annie Duke",
+ "cam": "tinh",
+ "nhac": {
+  "tac_gia": "Erik Satie, Gnossienne số 1 (1890)",
+  "nguon": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_1/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
+ "tranh": [
+  {
+   "id": 874,
+   "ten": "Landscape",
+   "hoa_si": "Jean Charles Cazin",
+   "nam": "c. 1895",
+   "nguon": "https://www.artic.edu/artworks/874",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": "cma:139816",
+   "ten": "Wooded and Hilly Landscape\r\n",
+   "hoa_si": "Jacob van Ruisdael",
+   "nam": "1660s",
+   "nguon": "https://clevelandart.org/art/1963.575",
+   "giay_phep": "CC0, Cleveland Museum of Art"
+  },
+  {
+   "id": 890,
+   "ten": "On the Road",
+   "hoa_si": "Jules Dupré",
+   "nam": "1856",
+   "nguon": "https://www.artic.edu/artworks/890",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": "met:437777",
+   "ten": "Guardroom with the Deliverance of Saint Peter",
+   "hoa_si": "David Teniers the Younger",
+   "nam": "ca. 1645–47",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437777",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
+  },
+  {
+   "id": "met:435868",
+   "ten": "The Card Players",
+   "hoa_si": "Paul Cézanne",
+   "nam": "1890–92",
+   "nguon": "https://www.metmuseum.org/art/collection/search/435868",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
+  }
+ ],
+ "dai": 14.14
+}
