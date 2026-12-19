@@ -1,0 +1,55 @@
+{
+ "dong": "Học mà không ra tiền thì học để làm gì?",
+ "trich": "Học quý nhất ở chỗ giúp mỗi người sống trọn vẹn hơn và tự đứng trên đôi chân của mình.",
+ "sach": "23 điều họ không nói với bạn về chủ nghĩa tư bản · Ha-Joon Chang",
+ "cam": "sang",
+ "nhac": {
+  "tac_gia": "Claude Debussy, Clair de lune (1905)",
+  "nguon": "https://www.mutopiaproject.org/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
+ "tranh": [
+  {
+   "id": 90333,
+   "ten": "An Alcove in the Art Students' League",
+   "hoa_si": "Charles Courtney Curran",
+   "nam": "1888",
+   "nguon": "https://www.artic.edu/artworks/90333",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 5304,
+   "ten": "Homer Dictating",
+   "hoa_si": "Pier Francesco Mola",
+   "nam": "1660–65",
+   "nguon": "https://www.artic.edu/artworks/5304",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 64715,
+   "ten": "After a Summer Shower",
+   "hoa_si": "George Inness",
+   "nam": "1894",
+   "nguon": "https://www.artic.edu/artworks/64715",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 93433,
+   "ten": "For to Be a Farmer's Boy",
+   "hoa_si": "Winslow Homer",
+   "nam": "1887",
+   "nguon": "https://www.artic.edu/artworks/93433",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  },
+  {
+   "id": 94841,
+   "ten": "The Song of the Lark",
+   "hoa_si": "Jules Breton",
+   "nam": "1884",
+   "nguon": "https://www.artic.edu/artworks/94841",
+   "giay_phep": "CC0, Art Institute of Chicago"
+  }
+ ],
+ "dai": 16.18
+}
