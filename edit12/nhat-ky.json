@@ -176,5 +176,18 @@
    93433,
    94841
   ]
+ },
+ {
+  "day": "2026-12-26",
+  "id": "sp_6s3f26062j5i",
+  "dong": "Người đứng gần ngai vàng nhất lại là người vua phải đề phòng nhất.",
+  "trich": "Không phải vợ con ghét vua, mà lợi của họ nằm ở cái chết của vua.",
+  "anh": [
+   "cma:95266",
+   "met:925168",
+   "cma:143206",
+   "met:437265",
+   "met:438112"
+  ]
  }
 ]

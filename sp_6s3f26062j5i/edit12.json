@@ -1,0 +1,55 @@
+{
+ "dong": "Người đứng gần ngai vàng nhất lại là người vua phải đề phòng nhất.",
+ "trich": "Không phải vợ con ghét vua, mà lợi của họ nằm ở cái chết của vua.",
+ "sach": "Hàn Phi Tử · Hàn Phi",
+ "cam": "canh",
+ "nhac": {
+  "tac_gia": "Ludwig van Beethoven, Sonata Ánh trăng, chương 1 (1801)",
+  "nguon": "https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/",
+  "giay_phep": "Public Domain",
+  "tieng_dan": "UprightPianoKW, FreePats, CC0"
+ },
+ "tranh": [
+  {
+   "id": "cma:95266",
+   "ten": "Portrait of Charles I (1600–1649)",
+   "hoa_si": "Anthony van Dyck",
+   "nam": "1600s or later",
+   "nguon": "https://clevelandart.org/art/1916.1039",
+   "giay_phep": "CC0, Cleveland Museum of Art"
+  },
+  {
+   "id": "met:925168",
+   "ten": "The Toilette",
+   "hoa_si": "Luis Paret y Alcázar",
+   "nam": "1772",
+   "nguon": "https://www.metmuseum.org/art/collection/search/925168",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
+  },
+  {
+   "id": "cma:143206",
+   "ten": "Portrait of Cardinal Guillaume Dubois",
+   "hoa_si": "Hyacinthe Rigaud",
+   "nam": "1723",
+   "nguon": "https://clevelandart.org/art/1967.17",
+   "giay_phep": "CC0, Cleveland Museum of Art"
+  },
+  {
+   "id": "met:437265",
+   "ten": "Maria Luisa of Parma (1751–1819), Later Queen of Spain",
+   "hoa_si": "Laurent Pécheux",
+   "nam": "1765",
+   "nguon": "https://www.metmuseum.org/art/collection/search/437265",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
+  },
+  {
+   "id": "met:438112",
+   "ten": "Queen Henrietta Maria",
+   "hoa_si": "Anthony van Dyck",
+   "nam": "1636",
+   "nguon": "https://www.metmuseum.org/art/collection/search/438112",
+   "giay_phep": "CC0, The Metropolitan Museum of Art"
+  }
+ ],
+ "dai": 16.17
+}
